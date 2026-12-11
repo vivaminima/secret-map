@@ -459,10 +459,10 @@ def closing_line(findings, new=None):
     `new` is the number of findings that were not there on the last run - known only when the
     user asked for --remember and there was a last run."""
     if new:
-        return "%d new since last run. Baseline diff and the HTML report are in Pro." % new
+        return "%d new since last run." % new
     if not findings:
         return None
-    return "%d finding%s. Pro can save a baseline and show only the new ones next run." % (
+    return "%d finding%s." % (
         findings, "" if findings == 1 else "s")
 
 
