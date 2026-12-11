@@ -11,7 +11,7 @@ Maps where API keys, passwords and tokens sit in a project without showing their
 
 Use `python` (Windows: `py -3` also works; macOS/Linux: `python3`). On Windows add `-X utf8` if the console shows broken characters.
 
-    python "${CLAUDE_PLUGIN_ROOT}/secret_map.py" <project-folder>
+    python "${CLAUDE_PLUGIN_ROOT}/engine/secret_map_pro.py" <project-folder>
 
 Run it from the user's project folder and pass the path they mean. If no path is given, ask which folder or file to check.
 
